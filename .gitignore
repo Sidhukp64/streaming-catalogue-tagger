@@ -1,0 +1,11 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Runtime SQLite database (auto-created by database.py / app.py)
+data/*.db
